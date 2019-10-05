@@ -1,6 +1,6 @@
 SSR 部署简单教学：
 
-Step 1  安裝SSR 軟件指令：
+Step 1  安裝SSR 軟件指令  :
 
 wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/ssr.sh && chmod +x ssr.sh && bash ssr.sh
 
@@ -8,16 +8,18 @@ Ubuntu 版本18 已經內置BBR 加速
 
 使用putty 登錄vps 下指令：
 
-putty 下載地址(win 64bit)： https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe 
+putty 下載地址(win 64bit)：https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe 
 
 putty 下載地址(win 32bit)：https://the.earth.li/~sgtatham/putty/latest/w32/putty.exe
 
 
 SSR 客戶端 4.9.2 (window版)
-下載地址：
-https://github.com/shadowsocksrr/shadowsocksr-csharp/releases/download/4.9.2/ShadowsocksR-win-4.9.2.zip
+下載地址  : :https://github.com/shadowsocksrr/shadowsocksr-csharp/releases/download/4.9.2/ShadowsocksR-win-4.9.2.zip
 
-youtube视频搭建ssr教学：
+SSR android 客户端：
+下載地址：https://play.google.com/store/apps/details?id=com.github.shadowsocksr
+
+youtube视频搭建ssr教学  :
 
 https://www.youtube.com/watch?v=XifwrEiAubI
 
@@ -37,11 +39,11 @@ https://www.youtube.com/watch?v=XifwrEiAubI
 ▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
 
 ssr账号使用逗比脚本搭建：
-shadowsockr多用户一键脚本：
+shadowsockr多用户一键脚本  :
 
 wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubiBackup/doubi/master/ssrmu.sh && chmod +x ssrmu.sh && bash ssrmu.sh
 
-shadowsockr单用户一键脚本：
+shadowsockr单用户一键脚本  :
 wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/ssr.sh && chmod +x ssr.sh && bash ssr.sh
 
 ▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
