@@ -1,3 +1,24 @@
+SSR 部署简单教学：
+
+Step 1  安裝SSR 軟件指令：
+wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/ssr.sh && chmod +x ssr.sh && bash ssr.sh
+
+Ubuntu 版本18 已經內置BBR 加速
+
+使用putty 登錄vps 下指令：
+
+putty 下載地址(win 64bit)： https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe 
+putty 下載地址(win 32bit)：https://the.earth.li/~sgtatham/putty/latest/w32/putty.exe
+
+
+SSR 客戶端 4.9.2 (window版)
+下載地址：https://github.com/shadowsocksrr/shadowsocksr-csharp/releases/download/4.9.2/ShadowsocksR-win-4.9.2.zip
+
+youtube视频搭建ssr教学：
+https://www.youtube.com/watch?v=XifwrEiAubI
+
+▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
+
 免费ssr账号分享，美国节点：使用逗比多用户脚本搭建
  I  P       : 45.77.109.253
  端口       : 2345
@@ -10,20 +31,20 @@
  SSR 二维码 : http://doub.pw/qr/qr.php?text=ssr://NDUuNzcuMTA5LjI1MzoyMzQ1OmF1dGhfYWVzMTI4X21kNTphZXMtMTI4LWN0cjpwbGFpbjpjR0ZoWW1WbA
 
 ▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
+
 ssr账号使用逗比脚本搭建：
 shadowsockr多用户一键脚本：
 wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubiBackup/doubi/master/ssrmu.sh && chmod +x ssrmu.sh && bash ssrmu.sh
 
 shadowsockr单用户一键脚本：
 wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/ssr.sh && chmod +x ssr.sh && bash ssr.sh
+
 ▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
-youtube视频搭建ssr教学：
-https://www.youtube.com/watch?v=XifwrEiAubI
-▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
+
 vultr活動：
 老用戶推薦新用戶，新用戶充值10美元, 獲得額外50美元(一個月內有效)，即是充值10美元有60美元可以使用。
 https://www.vultr.com/?ref=8274178-4F
 
 https://www.vultr.com/?ref=7260976
 
-
+<a href="https://www.vultr.com/?ref=8274178-4F"><img src="https://www.vultr.com/media/banners/banner_800x418.png" width="800" height="418"></a>
