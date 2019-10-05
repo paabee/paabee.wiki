@@ -19,6 +19,10 @@ SSR 客戶端 4.9.2 (window版)
 SSR android 客户端：
 下載地址：https://play.google.com/store/apps/details?id=com.github.shadowsocksr
 
+SSR IOS 客户端：Potatso Lite
+下載地址：https://apps.apple.com/tw/app/potatso-lite/id1239860606
+
+
 youtube视频搭建ssr教学  :
 
 https://www.youtube.com/watch?v=XifwrEiAubI
